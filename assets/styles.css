@@ -119,18 +119,21 @@ footer {
   section {
     padding: 50px 5%;
   }
+:root {
+  --mideth-green: #74B331;
+  --mideth-dark-green: #5A8F25;
+  --mideth-charcoal: #454B4D;
+  --mideth-white: #FFFFFF;
+  --mideth-light: #F1F7EB;
 
+  --mideth-navy: var(--mideth-charcoal);
+  --mideth-blue: var(--mideth-green);
+  --mideth-gold: var(--mideth-dark-green);
+}
 
 /* MIDETH GROUP - PREMIUM CORPORATE DESIGN */
 
 /* Brand colours */
-:root {
-  --mideth-navy: #111827;
-  --mideth-blue: #173b68;
-  --mideth-gold: #c9a227;
-  --mideth-white: #ffffff;
-  --mideth-light: #f4f6f9;
-}
 
 /* General appearance */
 body {
