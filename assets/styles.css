@@ -1130,3 +1130,96 @@ p {
     max-width: 190px;
   }
 }
+/* MIDETH HERO — SUBTLE TECHNOLOGY ANIMATIONS */
+
+.hero-art {
+  animation: heroGlow 6s ease-in-out infinite alternate;
+}
+
+.art-orbit {
+  transform-origin: center;
+  animation: orbitMotion 18s linear infinite;
+}
+
+.orbit-two {
+  animation-direction: reverse;
+  animation-duration: 24s;
+}
+
+.art-panel {
+  translate: 0 0;
+  animation: panelFloat 5s ease-in-out infinite;
+}
+
+.panel-back {
+  animation-delay: -2.5s;
+}
+
+.panel-front {
+  animation-delay: 0s;
+}
+
+.art-caption {
+  animation: captionFloat 5s ease-in-out infinite;
+}
+
+.art-gold {
+  animation: goldPulse 4s ease-in-out infinite;
+}
+
+@keyframes heroGlow {
+  from {
+    filter: drop-shadow(0 0 0 rgba(116,179,49,0));
+  }
+  to {
+    filter: drop-shadow(0 8px 22px rgba(116,179,49,0.22));
+  }
+}
+
+@keyframes orbitMotion {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes panelFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -12px;
+  }
+}
+
+@keyframes captionFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -5px;
+  }
+}
+
+@keyframes goldPulse {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .hero-art,
+  .art-orbit,
+  .art-panel,
+  .art-caption,
+  .art-gold {
+    animation: none !important;
+  }
+}
+
