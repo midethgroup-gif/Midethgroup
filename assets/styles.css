@@ -1222,4 +1222,181 @@ p {
     animation: none !important;
   }
 }
+/* MIDETH TECHNOLOGY HERO ANIMATION */
+
+.hero-art {
+    position: relative;
+    min-height: 420px;
+    overflow: hidden;
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(116,179,49,.22), transparent 45%),
+        linear-gradient(145deg, #263b32, #101c19);
+    border: 1px solid rgba(255,255,255,.12);
+}
+
+.tech-orbit {
+    position: absolute;
+    border: 1px solid rgba(116,179,49,.45);
+    border-radius: 50%;
+    left: 50%;
+    top: 43%;
+    transform: translate(-50%, -50%);
+}
+
+.orbit-one {
+    width: 300px;
+    height: 300px;
+    animation: techRotate 18s linear infinite;
+}
+
+.orbit-two {
+    width: 220px;
+    height: 220px;
+    border-style: dashed;
+    animation: techRotate 12s linear infinite reverse;
+}
+
+.tech-core {
+    position: absolute;
+    left: 50%;
+    top: 43%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #74B331, #315d22);
+    box-shadow: 0 0 55px rgba(116,179,49,.35);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    animation: corePulse 4s ease-in-out infinite;
+}
+
+.core-symbol {
+    font-size: 55px;
+    font-weight: 800;
+}
+
+.core-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.core-subtitle {
+    font-size: 7px;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.tech-card {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 13px;
+    width: 145px;
+    background: rgba(255,255,255,.95);
+    color: #454B4D;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+    animation: techFloat 5s ease-in-out infinite;
+}
+
+.tech-card strong {
+    font-size: 11px;
+    letter-spacing: .5px;
+}
+
+.tech-card small {
+    font-size: 9px;
+    color: #68736b;
+}
+
+.tech-icon {
+    color: #5A8F25;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.tech-card-one {
+    top: 12%;
+    left: 4%;
+}
+
+.tech-card-two {
+    top: 36%;
+    right: 3%;
+    animation-delay: 1s;
+}
+
+.tech-card-three {
+    bottom: 13%;
+    left: 12%;
+    animation-delay: 2s;
+}
+
+.tech-caption {
+    position: absolute;
+    bottom: 18px;
+    right: 20px;
+    left: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #dcebd5;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+@keyframes techRotate {
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes corePulse {
+    0%, 100% { box-shadow: 0 0 35px rgba(116,179,49,.25); }
+    50% { box-shadow: 0 0 65px rgba(116,179,49,.55); }
+}
+
+@keyframes techFloat {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -12px; }
+}
+
+@media (max-width: 700px) {
+    .hero-art {
+        min-height: 360px;
+    }
+
+    .tech-card {
+        width: 125px;
+        padding: 10px;
+    }
+
+    .orbit-one {
+        width: 250px;
+        height: 250px;
+    }
+
+    .orbit-two {
+        width: 185px;
+        height: 185px;
+    }
+
+    .tech-core {
+        width: 125px;
+        height: 125px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tech-orbit,
+    .tech-core,
+    .tech-card {
+        animation: none !important;
+    }
+}
+
 
