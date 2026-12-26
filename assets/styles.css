@@ -1390,13 +1390,3 @@ p {
         height: 125px;
     }
 }
-
-@media (prefers-reduced-motion: reduce) {
-    .tech-orbit,
-    .tech-core,
-    .tech-card {
-        animation: none !important;
-    }
-}
-
-
