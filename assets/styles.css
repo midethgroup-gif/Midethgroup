@@ -1224,7 +1224,7 @@ p {
   .art-gold {
     animation: none !important;
   }
-}
+animation: heroGlow 18s ease-in-out infinite alternate;}
 /* MIDETH TECHNOLOGY HERO ANIMATION */
 
 .hero-art {
