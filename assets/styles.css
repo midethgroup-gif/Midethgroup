@@ -1168,12 +1168,15 @@ p {
 }
 
 @keyframes heroGlow {
-  from {
-    filter: drop-shadow(0 0 0 rgba(116,179,49,0));
-  }
-  to {
-    filter: drop-shadow(0 8px 22px rgba(116,179,49,0.22));
-  }
+    from {
+        filter: drop-shadow(0 0 0 rgba(116,179,49,0));
+        background-position: 0% 50%;
+    }
+
+    to {
+        filter: drop-shadow(0 8px 22px rgba(116,179,49,0.22));
+        background-position: 100% 50%;
+    }
 }
 
 @keyframes orbitMotion {
@@ -1230,8 +1233,11 @@ p {
     overflow: hidden;
     border-radius: 24px;
     background:
-        radial-gradient(circle at 50% 45%, rgba(116,179,49,.22), transparent 45%),
-        linear-gradient(145deg, #263b32, #101c19);
+    radial-gradient(ellipse at 18% 18%, rgba(116,179,49,.30), transparent 42%),
+    radial-gradient(ellipse at 82% 28%, rgba(255,255,255,.14), transparent 36%),
+    radial-gradient(ellipse at 55% 90%, rgba(90,143,37,.28), transparent 48%),
+    linear-gradient(135deg, #182318 0%, #263b32 48%, #101c19 100%);
+background-size: 160% 160%;
     border: 1px solid rgba(255,255,255,.12);
 }
 
