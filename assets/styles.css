@@ -212,14 +212,15 @@ p {
 .hero {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(
-    125deg,
-    var(--mideth-dark-green),
-    var(--mideth-green)
-  );
+background:
+    radial-gradient(ellipse at 15% 20%, rgba(116,179,49,.42), transparent 38%),
+    radial-gradient(ellipse at 85% 25%, rgba(255,255,255,.13), transparent 32%),
+    radial-gradient(ellipse at 70% 85%, rgba(90,143,37,.30), transparent 42%),
+    linear-gradient(125deg, #073f2b 0%, #075338 48%, #123d2b 100%);
   color: white;
   padding: 105px 0 35px;
-}
+background-size: 180% 180%;
+animation: heroLiquidFlow 18s ease-in-out infinite alternate;}
 
 .hero .container {
   position: relative;
@@ -1394,5 +1395,14 @@ background-size: 160% 160%;
     .tech-core {
         width: 125px;
         height: 125px;
+    }
+}
+@keyframes heroLiquidFlow {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
     }
 }
